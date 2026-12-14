@@ -20,8 +20,8 @@
   },
   "optionalDependencies": {
     "express": "^5.3.0",
-    "helmet": "^8.3.0",
-    "mysql2": "^3.26.1",
+    "helmet": "^9.0.0",
+    "mysql2": "^3.26.6",
     "pg": "^8.23.1"
   }
 }
